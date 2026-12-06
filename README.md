@@ -1,6 +1,17 @@
-# Tasktivity
+<div align="center">
+
+# ✅ Tasktivity
 
 **Plan your day, track progress, and turn completed tasks into momentum.**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-C99500?style=flat&logo=javascript&logoColor=white)
+![Supabase Backend](https://img.shields.io/badge/Supabase-Backend-208B5C?style=flat&logo=supabase&logoColor=white)
+![OpenRouter AI](https://img.shields.io/badge/OpenRouter-AI-6467F2?style=flat&logo=openrouter&logoColor=white)
+![n8n Automation](https://img.shields.io/badge/n8n-Automation-EA4B71?style=flat&logo=n8n&logoColor=white)
+
+</div>
+
+---
 
 Tasktivity is a personal productivity web app with task scheduling, AI-assisted planning and chat, and XP, levels, and streaks. The frontend is plain HTML, CSS, and JavaScript; Supabase, OpenRouter, and an optional n8n/Telegram workflow provide connected features.
 
